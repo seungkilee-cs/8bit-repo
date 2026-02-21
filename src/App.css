@@ -1,0 +1,53 @@
+.terminal-layout {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow: hidden;
+  padding-bottom: 0.5rem;
+}
+
+h1 {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+  text-shadow: 2px 2px 0 var(--color-accent);
+}
+
+h2,
+h3,
+h4 {
+  font-family: var(--font-pixel);
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.prompt-user {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+.prompt-separator {
+  color: var(--color-text);
+}
+
+.prompt-path {
+  color: #ffb000;
+  /* distinctive yellow-ish amber for path */
+  font-weight: bold;
+}
+
+.prompt-symbol {
+  color: var(--color-text);
+}

@@ -1,0 +1,73 @@
+.projects-container {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: var(--font-mono);
+}
+
+.ls-output {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.ls-header {
+    display: flex;
+    font-weight: bold;
+    color: #ffb000;
+    border-bottom: 1px dashed var(--color-text-dim);
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.ls-row {
+    display: flex;
+    cursor: pointer;
+    padding: 0.2rem 0;
+    transition: background 0.2s;
+}
+
+.ls-row:hover {
+    background: rgba(51, 255, 0, 0.1);
+}
+
+.ls-col {
+    padding-right: 1rem;
+}
+
+.perms {
+    width: 120px;
+    color: var(--color-text-dim);
+}
+
+.size {
+    width: 80px;
+    text-align: right;
+    color: var(--color-text);
+}
+
+.date {
+    width: 150px;
+    text-align: right;
+    padding-right: 2rem;
+    color: #ffb000;
+}
+
+.name {
+    flex-grow: 1;
+    font-weight: bold;
+}
+
+.dir {
+    color: #3333ff;
+    text-shadow: 1px 1px 0 #000;
+}
+
+.exec {
+    color: var(--color-accent);
+}
+
+.project-detail-box {
+    margin-top: 2rem;
+    min-height: 200px;
+}

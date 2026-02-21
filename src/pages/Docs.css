@@ -1,0 +1,114 @@
+.docs-container {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: var(--font-mono);
+}
+
+.docs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.doc-item {
+    display: flex;
+    cursor: pointer;
+    padding: 0.2rem 0;
+    transition: background 0.2s;
+}
+
+.doc-item:hover {
+    background: rgba(51, 255, 0, 0.1);
+}
+
+.doc-item .perms {
+    width: 120px;
+    color: var(--color-text-dim);
+}
+
+.doc-item.dir .name {
+    color: #3333ff;
+    text-shadow: 1px 1px 0 #000;
+    font-weight: bold;
+}
+
+/* VIM AESTHETIC */
+.vim-container {
+    position: relative;
+    border: 2px solid var(--color-text-dim);
+    background: var(--color-bg);
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 2rem;
+    /* space for status bar */
+}
+
+.vim-content {
+    padding: 0.5rem;
+    flex-grow: 1;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.vim-empty-lines {
+    margin-top: 1rem;
+}
+
+.vim-line {
+    color: var(--color-text-dim);
+}
+
+.vim-tilde {
+    color: #3333ff;
+    font-weight: bold;
+}
+
+.vim-statusbar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--color-text-dim);
+    color: var(--color-bg);
+    display: flex;
+    justify-content: space-between;
+    padding: 0.2rem 1rem;
+    font-size: 0.9rem;
+    font-family: var(--font-mono);
+    font-weight: bold;
+}
+
+.vim-status-left,
+.vim-status-right {
+    display: flex;
+    gap: 1rem;
+}
+
+.vim-mode {
+    background: var(--color-accent);
+    color: var(--color-bg);
+    padding: 0 0.5rem;
+}
+
+.vim-exit-btn {
+    position: absolute;
+    bottom: 2.5rem;
+    right: 1rem;
+    background: var(--color-text);
+    color: var(--color-bg);
+    border: none;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 var(--color-text-dim);
+}
+
+.vim-exit-btn:hover {
+    background: var(--color-accent);
+}

@@ -1,0 +1,126 @@
+.terminal-prompt-container {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--color-text-dim);
+    font-family: var(--font-mono);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    height: 250px;
+    /* Constant height */
+    flex-shrink: 0;
+}
+
+.terminal-history {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    overflow-y: auto;
+    flex-grow: 1;
+    padding-right: 0.5rem;
+}
+
+.history-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.history-command {
+    margin-left: 0.5rem;
+    color: var(--color-text);
+}
+
+.command-output {
+    margin-left: 1rem;
+    color: var(--color-text-dim);
+    white-space: pre-wrap;
+    margin-top: 0.25rem;
+}
+
+.input-wrapper {
+    position: relative;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.terminal-input {
+    background: transparent;
+    border: none;
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    width: 100%;
+    outline: none;
+    caret-color: transparent;
+}
+
+/* Custom caret trick */
+.input-wrapper::after {
+    content: '_';
+    position: absolute;
+    color: var(--color-text);
+    animation: blink 1s step-end infinite;
+    pointer-events: none;
+    left: calc(var(--ch-width, 1.1rem) * var(--cursor-pos, 0));
+}
+
+.terminal-shortcuts {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.shortcut-label {
+    color: var(--color-text-dim);
+    font-size: 0.9rem;
+}
+
+.shortcut-btn {
+    background: transparent;
+    border: 1px dashed var(--color-text-dim);
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    padding: 0.2rem 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.shortcut-btn:hover {
+    background: rgba(51, 255, 0, 0.15);
+    border-color: var(--color-text);
+}
+
+.tab-suggestions {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid var(--color-text-dim);
+    padding: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    z-index: 1000;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.suggestion-item {
+    cursor: pointer;
+    color: var(--color-text);
+}
+
+.suggestion-item:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.light-theme .tab-suggestions {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
